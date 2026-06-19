@@ -1,0 +1,17 @@
+{
+  "name": "@stellar-inspector/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities for Stellar Inspector tools",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "stellar-sdk": "^11.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
